@@ -1,4 +1,5 @@
-"""The brain of TicketRouter: data, routing, evaluation and storage.
+"""What each person sees. One file per screen.
 
-Nothing in this folder draws anything on screen. The screens folder does that.
+These files only draw the page and react to clicks. The work itself is done by
+the functions in the core folder.
 """
